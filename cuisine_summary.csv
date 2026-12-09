@@ -1,0 +1,47 @@
+area,cuisine,restaurants,avg_rating,median_votes,rated
+Marathahalli,North Indian,150,3.37,34.0,118
+Marathahalli,Chinese,101,3.33,56.0,84
+Marathahalli,Biryani,72,3.44,88.5,66
+Marathahalli,South Indian,34,3.41,48.0,29
+Marathahalli,Andhra,30,3.65,141.5,28
+Marathahalli,Fast Food,27,3.43,39.0,21
+Marathahalli,Desserts,16,3.71,19.5,11
+Marathahalli,Bakery,16,3.55,18.0,11
+Marathahalli,Mughlai,14,3.32,49.5,10
+Marathahalli,Pizza,13,3.42,104.0,13
+Marathahalli,Beverages,13,3.51,58.0,12
+Marathahalli,Cafe,12,3.57,52.5,11
+Marathahalli,Continental,12,3.42,49.0,8
+Marathahalli,Italian,12,3.51,35.5,11
+Marathahalli,Seafood,11,3.7,195.0,9
+Marathahalli,Kebab,8,3.49,88.5,8
+Indiranagar,North Indian,65,3.66,103.0,55
+Indiranagar,Chinese,45,3.61,125.0,38
+Indiranagar,Cafe,43,3.88,197.0,42
+Indiranagar,Fast Food,32,3.55,152.0,31
+Indiranagar,Continental,30,3.73,140.5,27
+Indiranagar,Desserts,24,4.01,313.0,20
+Indiranagar,Biryani,21,3.67,98.0,19
+Indiranagar,South Indian,20,3.71,103.5,15
+Indiranagar,Beverages,18,3.99,171.5,16
+Indiranagar,Italian,15,3.76,134.0,14
+Indiranagar,Bakery,14,3.66,53.5,11
+Indiranagar,Healthy Food,13,3.96,137.0,11
+Indiranagar,Burger,13,3.82,315.0,12
+Indiranagar,Pizza,10,3.67,223.0,9
+Indiranagar,Salad,9,3.71,145.0,7
+Indiranagar,Seafood,9,3.91,198.0,8
+Indiranagar,Andhra,8,3.56,113.0,7
+Sarjapur Road,North Indian,62,3.49,24.0,46
+Sarjapur Road,Chinese,36,3.47,36.0,29
+Sarjapur Road,Biryani,26,3.54,43.0,21
+Sarjapur Road,South Indian,18,3.52,9.5,13
+Sarjapur Road,Fast Food,15,3.55,21.0,11
+Sarjapur Road,Desserts,12,3.87,37.5,10
+Sarjapur Road,Cafe,10,4.08,101.0,8
+Sarjapur Road,Continental,10,3.77,80.5,10
+Sarjapur Road,Bakery,10,3.71,27.5,8
+Sarjapur Road,Beverages,9,3.73,41.0,7
+Sarjapur Road,Andhra,8,3.1,19.5,5
+Sarjapur Road,Burger,8,3.67,53.0,7
+Sarjapur Road,Italian,8,3.89,118.5,8
