@@ -2,7 +2,7 @@
 
 An analysis of ~12,500 Bengaluru restaurants from a Zomato dataset, looking at where restaurant engagement is high but quality lags behind, and what that means for a new mid-range restaurant.
 
-**Live dashboard:** YOUR_TABLEAU_LINK
+**Live dashboard:** https://public.tableau.com/views/BengaluruRestaurantAnalysis/BengaluruRestaurantsWhereDoesQualityLagBehindDemand?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
 ![Dashboard](dashboard.png)
 
